@@ -1,0 +1,12 @@
+﻿# Certificates — local store, CA, expiring certs, SSL binding health
+#
+# Tickets this domain handles:
+#   - "HTTPS cert expiring soon / already expired"
+#   - "IIS binding using wrong cert"
+#   - "ADCS CA offline / issuing problems"
+#
+# Tools (planned):
+#   [x] Get-ExpiringCerts.ps1   LM\My + WebHosting expiry
+#   [x] Get-IISBindingCerts.ps1   HTTPS binding -> cert
+#   [x] Get-CAHealth.ps1   CertSvc + templates
+

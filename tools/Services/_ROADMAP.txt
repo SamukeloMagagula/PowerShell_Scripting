@@ -1,0 +1,10 @@
+﻿# Services — service control, dependencies, startup type
+#
+# Tickets this domain handles:
+#   - "Service X keeps stopping"
+#   - "Dependencies broken / service won't start"
+#
+# Tools:
+#   [x] Get-ServiceDeps.ps1        deps + dependents tree with status, account, path
+#   [x] Repair-Service.ps1         stop/start/restart + start-type; DRY-RUN unless -Apply
+#   [x] Get-ServiceCrashes.ps1     SCM 7024/7031/7034 (+7036 opt) grouped by service

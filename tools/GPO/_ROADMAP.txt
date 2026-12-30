@@ -1,0 +1,12 @@
+﻿# GPO — Group Policy application
+#
+# Tickets this domain handles:
+#   - "Drive mapping / printer mapping / proxy not applying"
+#   - "User lands in the wrong OU / wrong GPOs applying"
+#   - "Loopback processing misbehaving"
+#
+# Tools (planned):
+#   [x] Get-GPOApplied.ps1   gpresult applied + denied
+#   [x] Get-GPOReport.ps1   HTML for one GPO
+#   [x] Compare-GPOApplied.ps1   diff between two users
+

@@ -1,0 +1,12 @@
+﻿# RemoteAccess — RDP, RDS, Gateway, VPN
+#
+# Tickets this domain handles:
+#   - "User can't RDP to server"
+#   - "RDS session host disconnecting users"
+#   - "RD Gateway / RD Licensing offline"
+#
+# Tools (planned):
+#   [x] Test-RDPReach.ps1   3389 + RD Users membership
+#   [x] Get-RDSSessionHosts.ps1   collection hosts + sessions
+#   [x] Get-RDLicenseState.ps1   license servers + CALs
+

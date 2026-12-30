@@ -1,0 +1,13 @@
+﻿# Security — Defender, audit, lockouts, logon failures, local admins
+#
+# Tickets this domain handles:
+#   - "Account getting locked out, find the source"
+#   - "Defender real-time protection off / signatures stale"
+#   - "Too many local admins / unauthorized additions"
+#
+# Tools:
+#   [x] Get-LogonFailures.ps1      4625/4740 grouped by account + source
+#   [x] Get-LocalAdmins.ps1   local Administrators members
+#   [x] Get-DefenderStatus.ps1   AV + RTP + threats + exclusions
+#   [x] Get-AuditPolicy.ps1   auditpol readable form
+

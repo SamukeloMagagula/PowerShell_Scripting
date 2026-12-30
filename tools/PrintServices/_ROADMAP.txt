@@ -1,0 +1,12 @@
+﻿# PrintServices — spooler, drivers, queues, ports
+#
+# Tickets this domain handles:
+#   - "Print queue stuck / print spooler crashed"
+#   - "Driver missing / wrong driver installed"
+#   - "User can't see shared printer"
+#
+# Tools (planned):
+#   [x] Get-PrintQueueState.ps1   queues + job counts
+#   [x] Get-PrinterDrivers.ps1   drivers by arch
+#   [x] Repair-Spooler.ps1   stop/clear/start (DRY-RUN default)
+

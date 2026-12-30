@@ -1,0 +1,13 @@
+﻿# DNS — resolution, zones, forwarders, aging/scavenging
+#
+# Tickets this domain handles:
+#   - "User can't resolve intranet.company.local"
+#   - "Stale DNS record pointing at old server"
+#   - "External DNS resolution slow / failing"
+#
+# Tools (planned):
+#   [x] Test-DNSResolution.ps1   forward + reverse across servers
+#   [x] Get-DNSZoneHealth.ps1   zones + aging + record count
+#   [x] Get-StaleDNSRecords.ps1   dynamic A records older than N days
+#   [x] Test-DNSForwarders.ps1   query each forwarder
+

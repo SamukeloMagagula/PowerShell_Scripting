@@ -1,0 +1,14 @@
+﻿# Networking — IP config, routing, firewall, ports, TLS
+#
+# Tickets this domain handles:
+#   - "Server can't reach / be reached on port X"
+#   - "Default gateway wrong / routing broken"
+#   - "Firewall blocking a known-good flow"
+#   - "TLS handshake failing with partner system"
+#
+# Tools:
+#   [x] Get-NetworkConfig.ps1      IP, gateway, DNS, adapters, routes, APIPA check
+#   [x] Test-Port.ps1              TCP reachability from vantage point to dest:port(s)
+#   [x] Get-FirewallRules.ps1      profiles + rules matching port/direction
+#   [x] Test-TLSHandshake.ps1      handshake + TLS version + cert chain + expiry
+#   [x] Get-TraceRoute.ps1         hop-by-hop traceroute with reverse DNS

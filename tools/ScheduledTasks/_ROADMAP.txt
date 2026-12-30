@@ -1,0 +1,10 @@
+﻿# ScheduledTasks — task state, last run result
+#
+# Tickets this domain handles:
+#   - "The nightly job didn't run"
+#   - "Task runs but returns error code X"
+#
+# Tools (planned):
+#   [x] Get-TaskFailures.ps1   LastTaskResult != 0
+#   [x] Get-TaskHistory.ps1   TaskScheduler/Operational for a task
+

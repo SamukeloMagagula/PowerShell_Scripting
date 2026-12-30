@@ -1,0 +1,12 @@
+﻿# Updates — WSUS/WUA client, SCCM client, pending updates
+#
+# Tickets this domain handles:
+#   - "Server not getting patches / stuck on old build"
+#   - "Patching window missed, who's behind"
+#   - "WUA agent errors (0x80070xxx)"
+#
+# Tools (planned):
+#   [x] Get-PendingUpdates.ps1   WUA pending updates
+#   [x] Get-WUAHealth.ps1   agent + last check/install + WSUS
+#   [x] Get-SCCMClientState.ps1   CcmExec + last policy
+

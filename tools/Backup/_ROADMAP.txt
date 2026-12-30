@@ -1,0 +1,13 @@
+﻿# Backup — backup job state, last successful run, retention
+#
+# Tickets this domain handles:
+#   - "When did SERVER01 last back up successfully?"
+#   - "Backup job failed overnight, which one and why"
+#   - Pre-maintenance verification before patching/reboots
+#
+# Tools (planned):
+#   [x] Get-WSBStatus.ps1   Windows Server Backup
+#   [x] Get-VeeamJobStatus.ps1   Veeam B&R jobs
+#   [x] Get-AzureBackupStatus.ps1   MARS agent
+#   [x] Test-BackupAge.ps1   RPO threshold check
+

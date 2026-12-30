@@ -1,0 +1,13 @@
+﻿# HyperV — host + guest state, replication, checkpoints, VHDs
+#
+# Tickets this domain handles:
+#   - "VM is off / stuck starting / integration services missing"
+#   - "Hyper-V Replica broken"
+#   - "Checkpoint chain too long, performance issue"
+#
+# Tools (planned):
+#   [x] Get-VMInventory.ps1   VMs on host
+#   [x] Get-VMReplicaHealth.ps1   replica health
+#   [x] Get-VMCheckpoints.ps1   old checkpoints
+#   [x] Repair-VM.ps1   start/stop/save (DRY-RUN default)
+

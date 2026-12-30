@@ -1,0 +1,11 @@
+﻿# Performance — CPU, RAM, disk IO, top processes, resource hogs
+#
+# Tickets this domain handles:
+#   - "Server is slow, who's using CPU / memory"
+#   - Post-incident performance snapshot
+#
+# Tools (planned):
+#   [x] Get-TopProcesses.ps1   top N by CPU + memory
+#   [x] Get-PerfSnapshot.ps1   CPU/RAM/disk/net counters
+#   [x] Get-DiskIO.ps1   per-volume IOPS + latency
+

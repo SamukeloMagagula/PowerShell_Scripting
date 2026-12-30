@@ -1,0 +1,11 @@
+﻿# Events — log triage across System / Application / custom channels
+#
+# Tickets this domain handles:
+#   - "Server is throwing errors, find the noise"
+#   - Post-incident timeline reconstruction
+#
+# Tools:
+#   [x] Get-EventSummary.ps1       top N errors/warnings in System + Application
+#   [x] Get-EventsByTime.ps1   timeline between two timestamps
+#   [x] Export-EventChannel.ps1   evtx export of a channel
+

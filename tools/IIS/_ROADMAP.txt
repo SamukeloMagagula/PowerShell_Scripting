@@ -1,0 +1,13 @@
+﻿# IIS — sites, app pools, bindings, SSL, worker processes
+#
+# Tickets this domain handles:
+#   - "Website returning 503 / app pool stopped"
+#   - "HTTPS cert on binding expired"
+#   - "App pool recycling constantly"
+#
+# Tools (planned):
+#   [x] Get-IISState.ps1   sites + pools + workers
+#   [ ] Get-IISBindings.ps1        bindings with cert expiry
+#   [x] Repair-AppPool.ps1   recycle/start/stop (DRY-RUN default)
+#   [x] Get-IISLogs.ps1   tail/grep W3SVC logs
+

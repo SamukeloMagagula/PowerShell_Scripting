@@ -1,0 +1,12 @@
+﻿# Cluster — Windows Failover Cluster health
+#
+# Tickets this domain handles:
+#   - "Cluster resource offline / failed over unexpectedly"
+#   - "Node evicted / can't rejoin"
+#   - "Quorum witness unreachable"
+#
+# Tools (planned):
+#   [x] Get-ClusterHealth.ps1   nodes + resources + quorum
+#   [x] Get-ClusterEvents.ps1   FOC/Operational tail
+#   [x] Test-ClusterNetworks.ps1   networks + interfaces
+

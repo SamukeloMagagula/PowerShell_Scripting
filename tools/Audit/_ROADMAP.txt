@@ -1,0 +1,12 @@
+﻿# Audit — whole-server health snapshot
+#
+# Tickets this domain handles:
+#   - "Server feels slow / something's wrong, give me a report"
+#   - Handover / onboarding of a new server
+#   - Compliance / change-review attestation
+#
+# Tools:
+#   [x] Get-ServerAudit.ps1        system, uptime, memory, services, security, patching, events
+#   [x] Get-BaselineDrift.ps1   compare vs baseline JSON
+#   [x] Get-InventoryReport.ps1   full HW+SW inventory
+

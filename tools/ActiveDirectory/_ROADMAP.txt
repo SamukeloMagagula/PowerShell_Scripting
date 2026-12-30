@@ -1,0 +1,19 @@
+﻿# ActiveDirectory — AD identity, DCs, replication, trusts, FSMO
+#
+# Tickets this domain handles:
+#   - "Account locked / password expired / can't log in"
+#   - "User not in group X / group membership missing"
+#   - "New hire onboarding / leaver offboarding"
+#   - "AD replication broken between sites"
+#   - "FSMO role holder down / needs seizing"
+#   - "Trust relationship with domain X failed"
+#
+# Tools (shipped + planned):
+#   [x] Get-UserTroubles.ps1       locked/expired/groups/lastLogon/badPwdCount
+#   [x] Get-GroupMembers.ps1   direct + recursive membership
+#   [x] Get-DCHealth.ps1   dcdiag summary
+#   [x] Get-ReplicationStatus.ps1   repl partners + failures
+#   [x] Get-FSMORoles.ps1   all 5 FSMO roles
+#   [x] Get-ADTrust.ps1   trusts + nltest verify
+#   [x] Repair-ADUser.ps1   unlock/enable/disable/forcepwd (DRY-RUN default)
+

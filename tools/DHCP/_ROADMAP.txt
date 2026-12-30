@@ -1,0 +1,12 @@
+﻿# DHCP — scopes, leases, reservations, failover
+#
+# Tickets this domain handles:
+#   - "User not getting an IP / APIPA address"
+#   - "Scope full, out of leases"
+#   - "DHCP failover partner out of sync"
+#
+# Tools (planned):
+#   [x] Get-DHCPScopeHealth.ps1   scope util %
+#   [x] Get-DHCPLeases.ps1   leases with host/MAC filter
+#   [x] Test-DHCPFailover.ps1   failover relationship state
+

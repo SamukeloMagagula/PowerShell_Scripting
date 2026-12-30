@@ -1,0 +1,14 @@
+﻿# Storage — physical disks, volumes, SMART, iSCSI, Storage Spaces
+#
+# Tickets this domain handles:
+#   - "Drive X full / growing fast"
+#   - "Disk reporting SMART errors"
+#   - "Storage Pool in degraded state"
+#   - "iSCSI target lost"
+#
+# Tools (planned):
+#   [x] Get-DiskHealth.ps1   physical disks + SMART
+#   [x] Get-VolumeUsage.ps1   volumes + top folders
+#   [x] Get-StoragePoolHealth.ps1   Storage Spaces/S2D
+#   [x] Get-ISCSISessions.ps1   iSCSI targets + sessions
+

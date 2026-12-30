@@ -1,0 +1,13 @@
+﻿# SQL — SQL Server service, connectivity, backup state
+#
+# Tickets this domain handles:
+#   - "App can't reach database"
+#   - "SQL agent jobs failing"
+#   - "Database in suspect / recovery / offline"
+#
+# Tools (planned):
+#   [x] Get-SQLInstances.ps1   instances + service + port
+#   [x] Test-SQLConnectivity.ps1   SqlClient + @@VERSION
+#   [x] Get-SQLJobFailures.ps1   msdb job history
+#   [x] Get-SQLDatabaseState.ps1   databases not ONLINE
+

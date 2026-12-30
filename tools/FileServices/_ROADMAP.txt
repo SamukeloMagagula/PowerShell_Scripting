@@ -1,0 +1,14 @@
+﻿# FileServices — SMB shares, NTFS/share perms, DFS, DFSR, quotas
+#
+# Tickets this domain handles:
+#   - "I can't access \\server\share"
+#   - "Access denied on folder X (but my colleague can)"
+#   - "DFS namespace target offline"
+#   - "DFSR replication backlog growing"
+#
+# Tools:
+#   [x] Get-ShareAccess.ps1        share+NTFS ACL + direct-user ACE hit check
+#   [x] Get-OpenFiles.ps1          Get-SmbOpenFile filtered by user/client/path
+#   [x] Get-DFSNHealth.ps1         DFS namespace folders + target state
+#   [x] Get-DFSRBacklog.ps1        DFSR backlog per replicated folder, every partner
+#   [x] Get-FSRMQuotaUsage.ps1     FSRM quota usage % with warn/fail thresholds
